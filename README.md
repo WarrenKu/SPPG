@@ -2,6 +2,8 @@
 
 Website statis untuk profil SPPG Batam dalam mendukung Program Makan Bergizi Gratis (MBG). Tampilan dibuat responsif, interaktif, dan cocok sebagai halaman informasi publik.
 
+- https://warrenku.github.io/sppg/
+
 ## Fitur
 
 - Navbar responsif dengan hamburger menu.
