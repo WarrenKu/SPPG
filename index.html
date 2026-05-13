@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Profil interaktif SPPG Batam untuk mendukung Program Makan Bergizi Gratis, lengkap dengan layanan, anggaran, kritik saran, QnA, dan lowongan kerja.">
+  <title>SPPG Batam | Makan Bergizi Gratis</title>
+  <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/WarrenKu/SPPG/refs/heads/main/file_0000000022b87208a618bb45371f4140.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://unpkg.com/lucide@latest" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="welcome-screen" id="welcomeScreen" aria-hidden="true">
+    <div class="welcome-card liquid">
+      <img src="https://raw.githubusercontent.com/WarrenKu/SPPG/refs/heads/main/file_0000000022b87208a618bb45371f4140.png" alt="Logo SPPG" class="welcome-logo">
+      <div class="loader-ring"></div>
+      <p class="welcome-kicker">SPPG Batam</p>
+      <h1>Menyusun layanan gizi publik...</h1>
+      <div class="progress-bar"><span></span></div>
+      <small id="bootText">Memuat data program MBG</small>
+    </div>
+  </div>
+
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="top-strip">
+    <div class="strip-track">
+      <span>Creating by <a href="https://github.com/warrenku" target="_blank" rel="noreferrer">Warrenku &lt;&gt;</a></span>
+      <span>Powerby @ChatGPT</span>
+      <span>hidup sendirian tanpa kekasih, cukup sekian terimakasih</span>
+      <span>Creating by <a href="https://github.com/warrenku" target="_blank" rel="noreferrer">Warrenku &lt;&gt;</a></span>
+      <span>Powerby @ChatGPT</span>
+      <span>hidup sendirian tanpa kekasih, cukup sekian terimakasih</span>
+      <span>Creating by <a href="https://github.com/warrenku" target="_blank" rel="noreferrer">Warrenku &lt;&gt;</a></span>
+      <span>Powerby @ChatGPT</span>
+    </div>
+  </div>
+
+  <header class="site-header" id="header">
+    <nav class="navbar liquid" aria-label="Navigasi utama">
+      <a class="brand" href="#beranda" aria-label="SPPG Batam Beranda">
+        <img src="https://raw.githubusercontent.com/WarrenKu/SPPG/refs/heads/main/file_0000000022b87208a618bb45371f4140.png" alt="Logo SPPG">
+        <span>
+          <strong>SPPG Batam</strong>
+          <small>Satuan Pelayanan Pemenuhan Gizi</small>
+        </span>
+      </a>
+
+      <button class="hamburger" id="hamburger" type="button" aria-label="Buka menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#program">Program</a>
+        <a href="#layanan">Pelayanan</a>
+        <a href="#anggaran">Anggaran</a>
+        <a href="#kritik">Kritik & Saran</a>
+        <a href="#karier">Lowongan</a>
+        <a href="#kontak">Kontak</a>
+      </div>
+
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Ganti tema">
+        <i data-lucide="sun"></i>
+        <span></span>
+        <i data-lucide="moon"></i>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="beranda">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-content">
+        <div class="hero-text reveal">
+          <div class="badge liquid">
+            <i data-lucide="sparkles"></i>
+            <span id="typingText">Selamat datang di SPPG Batam</span>
+          </div>
+          <h1>Pusat layanan gizi yang menyiapkan makanan bergizi, aman, dan tepat sasaran.</h1>
+          <p class="select-copy focus-target" id="heroFocusText" tabindex="-1">SPPG Batam hadir sebagai dapur pelayanan publik untuk mendukung Program Makan <span>Bergizi Gratis (MBG), mulai dari persiapan bahan pangan, produksi menu seimbang, pengemasan higienis, hingga distribusi ke penerima manfaat.</span></p>
+          <div class="hero-actions">
+            <a class="btn primary magnetic" href="#program"><i data-lucide="arrow-down-circle"></i> Jelajahi Program</a>
+          </div>
+        </div>
+
+        <div class="hero-panel liquid reveal delay-1">
+          <div class="panel-top">
+            <span class="pulse-dot"></span>
+            <span>Pelayanan realtime</span>
+            <strong id="randomPercent">0%</strong>
+          </div>
+          <div class="service-visual">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgLJBeJV7XNBjlAle7zk7HutNBnoHTh4T4Lw&s" alt="Pelayanan makanan bergizi SPPG">
+            <div class="float-card one">
+              <i data-lucide="chef-hat"></i>
+              <span>Dapur aktif</span>
+            </div>
+            <div class="float-card two">
+              <i data-lucide="shield-check"></i>
+              <span>QC higienis</span>
+            </div>
+          </div>
+          <div class="skeleton-stack" aria-label="Status proses">
+            <span></span><span></span><span></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats section">
+      <div class="stat-card reveal">
+        <i data-lucide="calendar-check"></i>
+        <strong class="slot-number" data-final="06 Jan">--</strong>
+        <span>Program MBG mulai dilaksanakan bertahap</span>
+      </div>
+      <div class="stat-card reveal delay-1">
+        <i data-lucide="wallet-cards"></i>
+        <strong class="slot-number" data-final="Rp71 T">--</strong>
+        <span>Anggaran APBN 2025</span>
+      </div>
+      <div class="stat-card reveal delay-2">
+        <i data-lucide="map-pin"></i>
+        <strong class="slot-number" data-final="Batam">--</strong>
+        <span>Area profil layanan yang ditampilkan</span>
+      </div>
+      <div class="stat-card reveal delay-3">
+        <i data-lucide="users-round"></i>
+        <strong class="slot-number" data-final="AKG">--</strong>
+        <span>Acuan gizi mengikuti standar resmi</span>
+      </div>
+    </section>
+
+    <section class="program section" id="program">
+      <div class="section-head reveal">
+        <span class="eyebrow">Pengenalan Program</span>
+        <h2>Apa itu SPPG dan MBG?</h2>
+        <p>SPPG adalah unit layanan yang mengelola pemenuhan gizi harian untuk mendukung MBG. Alurnya dibuat tertib: perencanaan menu, pengadaan bahan, produksi, pengawasan mutu, distribusi, dan pelaporan.</p>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-item reveal">
+          <span>01</span>
+          <h3>Pengenalan Awal</h3>
+          <p>SPPG menjadi titik operasional yang memastikan makanan bergizi disiapkan sesuai standar kebersihan, porsi, dan kebutuhan penerima manfaat.</p>
+        </article>
+        <article class="timeline-item reveal delay-1">
+          <span>02</span>
+          <h3>Program MBG</h3>
+          <p>MBG diarahkan untuk anak sekolah, balita, santri, ibu hamil, dan ibu menyusui melalui dukungan layanan dapur dan distribusi.</p>
+        </article>
+        <article class="timeline-item reveal delay-2">
+          <span>03</span>
+          <h3>Pelaksanaan</h3>
+          <p>Program MBG mulai berjalan pada 6 Januari 2025, dengan pelaksanaan bertahap agar mutu layanan tetap terjaga.</p>
+        </article>
+        <article class="timeline-item reveal delay-3">
+          <span>04</span>
+          <h3>Evaluasi Publik</h3>
+          <p>Masukan masyarakat dipakai untuk memperbaiki menu, distribusi, komunikasi layanan, dan kesiapan fasilitas.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="services section" id="layanan">
+      <div class="section-head reveal">
+        <span class="eyebrow">Pelayanan</span>
+        <h2>Alur kerja yang bisa dipantau</h2>
+        <p>Setiap layanan dibuat interaktif agar pengunjung mudah memahami proses tanpa teks yang berlebihan.</p>
+      </div>
+
+      <div class="service-grid">
+        <article class="service-card reveal">
+          <img src="https://cdn25.metrotvnews.com/img/nasional/2025/Menu%20MBG%20yang%20disalurkan%20SPPG%20Kalidawir%20ke%20sekolah-sekolah%20di%20wilayahnya_%20Dok_%20Instagram%20%40SPPGKalidawir.jpeg" alt="Menu MBG yang disalurkan SPPG">
+          <div>
+            <i data-lucide="salad"></i>
+            <h3>Perencanaan Menu</h3>
+            <p>Menu disusun memperhatikan karbohidrat, protein, sayur, buah, dan standar keamanan pangan.</p>
+          </div>
+        </article>
+        <article class="service-card reveal delay-1">
+          <img src="https://awsimages.detik.net.id/community/media/visual/2026/03/05/mbg-di-lumajang-tetap-jalan-saat-ramadan-menu-diubah-jadi-paket-kering-1772689180352_169.jpeg?w=600&q=90" alt="Paket menu MBG">
+          <div>
+            <i data-lucide="utensils"></i>
+            <h3>Produksi Higienis</h3>
+            <p>Dapur kerja mengikuti jadwal produksi, sanitasi alat, pengecekan bahan, dan pengemasan rapi.</p>
+          </div>
+        </article>
+        <article class="service-card reveal delay-2">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhVAMebPFTVjnqxZyL0gHKEiL2e6A0pY-brA&s" alt="Distribusi dan pelayanan MBG">
+          <div>
+            <i data-lucide="truck"></i>
+            <h3>Distribusi Tertib</h3>
+            <p>Pengiriman diprioritaskan tepat waktu, tercatat, dan mudah ditelusuri dari dapur ke lokasi penerima.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="budget section" id="anggaran">
+      <div class="budget-card liquid reveal">
+        <div>
+          <span class="eyebrow">Anggaran</span>
+          <h2>APBN 2025 untuk MBG: Rp71 triliun</h2>
+          <p>Anggaran nasional MBG 2025 disetujui sebesar Rp71 triliun. Di tingkat SPPG, informasi anggaran lokal sebaiknya ditampilkan sebagai ringkasan operasional, kebutuhan bahan, logistik, SDM, dan pengawasan mutu.</p>
+          <p class="select-copy budget-highlight">Pelaksanaan dimulai 6 Januari 2025 dan dilakukan bertahap dengan fokus pada mutu makanan, ketepatan distribusi, serta evaluasi layanan publik.</p>
+        </div>
+        <div class="budget-meter" aria-label="Visualisasi anggaran">
+          <div class="meter-circle"><span>Rp71T</span></div>
+          <ul>
+            <li><span></span> Bahan pangan dan menu</li>
+            <li><span></span> Operasional dapur</li>
+            <li><span></span> Distribusi dan monitoring</li>
+            <li><span></span> Evaluasi layanan</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="feedback section" id="kritik">
+      <div class="section-head reveal">
+        <span class="eyebrow">Aspirasi</span>
+        <h2>Kritik dan saran pelayanan</h2>
+        <p>Form ini dibuat sebagai contoh UI aspirasi. Data belum dikirim ke server, tetapi pengunjung mendapat umpan balik visual setelah mengisi.</p>
+      </div>
+      <form class="form-panel liquid reveal" id="feedbackForm">
+        <div class="field">
+          <label for="nama">Nama</label>
+          <input id="nama" name="nama" type="text" placeholder="Nama lengkap" required>
+        </div>
+        <div class="field">
+          <label for="kategori">Kategori masukan</label>
+          <select id="kategori" name="kategori" required>
+            <option value="">Pilih kategori</option>
+            <option>Menu dan porsi</option>
+            <option>Distribusi</option>
+            <option>Kebersihan</option>
+            <option>Pelayanan petugas</option>
+          </select>
+        </div>
+        <div class="field full">
+          <label for="pesan">Detail masukan</label>
+          <textarea id="pesan" name="pesan" rows="5" placeholder="Tulis kritik atau saran yang jelas dan sopan" required></textarea>
+        </div>
+        <button class="btn primary full" type="submit"><i data-lucide="send"></i> Kirim Aspirasi</button>
+        <p class="form-status" id="feedbackStatus" role="status"></p>
+      </form>
+    </section>
+
+    <section class="career section" id="karier">
+      <div class="section-head reveal">
+        <span class="eyebrow">Lowongan</span>
+        <h2>Pengisian form lowongan pekerjaan</h2>
+        <p>Contoh kanal rekrutmen untuk posisi pendukung operasional SPPG Batam.</p>
+      </div>
+      <div class="career-layout">
+        <div class="job-list reveal">
+          <button class="job-card active" type="button" data-job="Ahli Gizi"><i data-lucide="stethoscope"></i><span>Ahli Gizi</span></button>
+          <button class="job-card" type="button" data-job="Juru Masak"><i data-lucide="chef-hat"></i><span>Juru Masak</span></button>
+          <button class="job-card" type="button" data-job="Petugas Distribusi"><i data-lucide="package-check"></i><span>Petugas Distribusi</span></button>
+          <button class="job-card" type="button" data-job="Admin Pelaporan"><i data-lucide="clipboard-list"></i><span>Admin Pelaporan</span></button>
+        </div>
+        <form class="form-panel liquid reveal delay-1" id="careerForm">
+          <div class="field">
+            <label for="pelamar">Nama pelamar</label>
+            <input id="pelamar" type="text" placeholder="Nama sesuai KTP" required>
+          </div>
+          <div class="field">
+            <label for="posisi">Posisi</label>
+            <input id="posisi" type="text" value="Ahli Gizi" required>
+          </div>
+          <div class="field">
+            <label for="telepon">Nomor WhatsApp</label>
+            <input id="telepon" type="tel" placeholder="08xxxxxxxxxx" required>
+          </div>
+          <div class="field">
+            <label for="pengalaman">Pengalaman</label>
+            <select id="pengalaman" required>
+              <option value="">Pilih pengalaman</option>
+              <option>0-1 tahun</option>
+              <option>1-3 tahun</option>
+              <option>Lebih dari 3 tahun</option>
+            </select>
+          </div>
+          <div class="field full">
+            <label for="motivasi">Motivasi singkat</label>
+            <textarea id="motivasi" rows="4" placeholder="Ceritakan kenapa ingin bergabung" required></textarea>
+          </div>
+          <button class="btn primary full" type="submit"><i data-lucide="briefcase-business"></i> Ajukan Lamaran</button>
+          <p class="form-status" id="careerStatus" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="qna section">
+      <div class="section-head reveal">
+        <span class="eyebrow">QnA</span>
+        <h2>Pertanyaan umum</h2>
+        <p>Jawaban singkat untuk hal yang paling sering ditanyakan masyarakat.</p>
+      </div>
+      <div class="accordion reveal" id="accordion">
+        <details open>
+          <summary>Apa tugas utama SPPG Batam?</summary>
+          <p>Mengelola layanan pemenuhan gizi mulai dari persiapan bahan, produksi makanan, pengawasan mutu, hingga distribusi kepada penerima manfaat.</p>
+        </details>
+        <details>
+          <summary>Kapan MBG mulai dilaksanakan?</summary>
+          <p>Program MBG mulai dilaksanakan pada 6 Januari 2025 secara bertahap.</p>
+        </details>
+        <details>
+          <summary>Bagaimana masyarakat memberi saran?</summary>
+          <p>Masyarakat dapat mengisi kanal aspirasi, menghubungi kontak resmi, atau menyampaikan masukan langsung ke pos layanan SPPG setempat.</p>
+        </details>
+        <details>
+          <summary>Apa prioritas kualitas makanan?</summary>
+          <p>Porsi sesuai kebutuhan, bahan aman, proses higienis, distribusi tepat waktu, dan evaluasi berkala berdasarkan masukan penerima manfaat.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="contact section" id="kontak">
+      <div class="contact-card liquid reveal">
+        <div>
+          <span class="eyebrow">Hubungi Detail</span>
+          <h2>SPPG Batam</h2>
+          <p>Alamat layanan: Batam, Kepulauan Riau, Indonesia. Detail titik kantor dapat disesuaikan dengan alamat SPPG resmi setempat.</p>
+          <div class="contact-lines">
+            <a href="mailto:info@sppgbatam.go.id"><i data-lucide="mail"></i> info@sppgbatam.go.id</a>
+            <a href="tel:+627783000000"><i data-lucide="phone"></i> +62 778 3000 000</a>
+            <a href="https://maps.google.com/?q=Batam%20Kepulauan%20Riau" target="_blank" rel="noreferrer"><i data-lucide="map"></i> Lihat lokasi Batam</a>
+          </div>
+        </div>
+        <div class="map-card logo-card">
+          <img src="https://raw.githubusercontent.com/WarrenKu/SPPG/refs/heads/main/file_0000000022b87208a618bb45371f4140.png" alt="Logo resmi SPPG" class="contact-logo">
+          <span class="map-pin"><i data-lucide="map-pin"></i> Batam</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="bottom-follow">
+      <div class="strip-track">
+        <span>Creating by <a href="https://github.com/warrenku" target="_blank" rel="noreferrer">Warrenku &lt;&gt;</a></span>
+        <span>Powerby @ChatGPT</span>
+        <span>hidup sendirian tanpa kekasih, cukup sekian terimakasih</span>
+        <span>Creating by <a href="https://github.com/warrenku" target="_blank" rel="noreferrer">Warrenku &lt;&gt;</a></span>
+        <span>Powerby @ChatGPT</span>
+        <span>hidup sendirian tanpa kekasih, cukup sekian terimakasih</span>
+        <span>Creating by <a href="https://github.com/warrenku" target="_blank" rel="noreferrer">Warrenku &lt;&gt;</a></span>
+        <span>Powerby @ChatGPT</span>
+      </div>
+    </div>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="https://raw.githubusercontent.com/WarrenKu/SPPG/refs/heads/main/file_0000000022b87208a618bb45371f4140.png" alt="Logo SPPG">
+        <p>SPPG Batam - profil layanan publik untuk Program Makan Bergizi Gratis.</p>
+      </div>
+      <div class="footer-info">
+        <small>Informasi detail didapatkan dari sumber resmi:</small>
+        <a href="https://www.bgn.go.id/news/artikel/bgn-akan-memulai-program-mbg-secara-bertahap" target="_blank" rel="noreferrer">Badan Gizi Nasional</a>
+        <a href="https://mediakeuangan.kemenkeu.go.id/article/show/menilik-eksistensi-program-mbg-atau-makan-bergizi-gratis" target="_blank" rel="noreferrer">Media Keuangan Kemenkeu</a>
+      </div>
+      <div class="social-links" aria-label="Media sosial">
+        <small>Ikuti media sosial kami</small>
+        <a href="#" class="inert-social" aria-label="Instagram SPPG"></i> Instagram</a>
+        <a href="#" class="inert-social" aria-label="TikTok SPPG"></i> TikTok</a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-top" id="scrollTop" type="button" aria-label="Kembali ke atas">
+    <i data-lucide="arrow-up"></i>
+  </button>
+  <div class="toast" id="toast" role="status">Informasi disalin</div>
+</body>
+</html>
